@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KD MOBILES HOME PAGE
+    </title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <img src="Colorful Thunder Tech Mobile Free Logo.png" class="logo-img">
+
+    <div class="menu" id="menu">
+        <a href="#">Services</a>
+        <a href="#">Repairing</a>
+        <a href="#">Mobiles</a>
+        <a href="#">Address</a>
+        <a href="#">Work</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </div>
+
+    <div class="hamburger" onclick="toggleMenu()">
+        ☰
+    </div>
+</nav>
+
+<script>
+function toggleMenu() {
+    document.getElementById("menu").classList.toggle("show");
+}
+</script>
+
+<script>
+const images = [
+    
+    "images/imageone.png",
+    "images/imagetwo.png"
+
+];
+
+let current = 0;
+
+function showSlide() {
+    document.getElementById("slide").src = images[current];
+}
+
+function nextSlide() {
+    current = (current + 1) % images.length;
+    showSlide();
+}
+
+function prevSlide() {
+    current = (current - 1 + images.length) % images.length;
+    showSlide();
+}
+
+setInterval(nextSlide, 3000);
+</script>
+
+<div class="slider">
+    <img id="slide" src="images/imageone.png" alt="Slider Image">
+    <img id="slider" src="" alt="slider Image">
+
+    <button class="prev" onclick="prevSlide()">❮</button>
+    <button class="next" onclick="nextSlide()">❯</button>
+</div>
+<div class="content">
+    <br>
+    <h1 style="text-align: center; font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; color: #ffffff;border: 1px solid black; margin: 25px; background-color: #444; border-radius: 18px;">
+        K-D Mobile & Services
+    </h1>
+</div>
+<div class="sliderr">
+    <h1>Our Working is Fast, Professional & Reliable</h1>
+</div>
+</body>
+</html>
